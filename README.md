@@ -39,7 +39,7 @@ An AI-powered web application that generates summaries of YouTube videos with mu
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/tejus2004/youtube_video_summarizer.git
    cd youtube-summarizer
    ```
 
